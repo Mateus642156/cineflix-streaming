@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎬 CineFlix</title>
+    <link rel="stylesheet" href="CSS/main.css">
+    <script src="JS/script.js" defer></script>
+
+    <!--links do boostratp-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+
+    <div id="page">
+        <header>
+            <div class="pesquisa">
+                <i class="bi bi-search"></i><input type="text" placeholder=" Busca por filmes, séries,atores..."
+                    id="pesquisa">
+            </div>
+
+            <div class="acoes">
+                <button class="btn-sino">
+                    <i class="bi bi-bell"></i>
+                    <span class="badge-notificacao">
+                        3
+                    </span>
+                </button>
+
+                <div class="menu-notificacao">
+                    <h3>Notificações</h3>
+                    <ul>
+                        <li><a href="#" class="btnNovoFilme">🎬 Novo filme adicionado</a></li>
+
+                        <li><a href="#" class="btnNovaSerie">📺 Nova série disponível</a></li>
+
+                        <li><a href="#" class="btnBemVindo">⭐ Bem-vindo ao CineFlix</a></li>
+                    </ul>
+                </div>
+
+                <div class="perfil">
+                    <img src="IMG/Teus.jpeg" alt="">
+                    <button class="btn-perfil">
+                        <i class="bi bi-chevron-down"></i>
+                    </button>
+
+                    <ul class="menu-perfil">
+                        <li><a href="#" class="menu-perfilLink">Menu perfil</a></li>
+                        <li><a href="#" class="btnConfigConfiguracoes">Configurações</a></li>
+                        <li><a href="#" class="btnSair">Sair</a></li>
+                    </ul>
+                </div>
+            </div>
+
+        </header>
+        <nav class="sidebar">
+            <div class="logo">
+                <img src="IMG/CineFlix.png" alt="logo">
+            </div>
+
+
+            <ul>
+                <li>
+                    <a href="#inicio" class="inicio">🏠 Início</a>
+                </li>
+                <li>
+                    <a href="#categoria">🎭 Categoria</a>
+                </li>
+                <li>
+                    <a href="#lista" class="minha-lista">❤️ Minha Lista</a>
+                </li>
+                <li>
+                    <a href="#favoritos" class="favoritos">⭐ Favoritos</a>
+                </li>
+                <li>
+                    <a href="#assistir" class="assistir-depois">⏰ Assistir depois</a>
+                </li>
+                <li>
+                    <a href="#configuracao" class="configuracoes">⚙️ Configurações</a>
+                </li>
+            </ul>
+
+            <div class="premium">
+                <img src="IMG/coroa.png" alt="">
+                <h2>Seja Premium</h2>
+                <p>Aproveite ainda mais <br>
+                    filmes e séries!
+                </p>
+                <button class="btn-assista">
+                    Assista agora
+                </button>
+            </div>
+
+
+            <div class="redes">
+                <p>CineFlix &copy;2026<br>
+                    Todos os direitos reservados.
+                </p>
+                <ul>
+                    <li>
+                        <a href="https://www.instagram.com/click_convert_360/#">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.youtube.com/">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/Mateus642156">
+                            <i class="bi bi-github"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://linkedin.com/in/mateus-henrique-de-lima" target="_blank">
+
+                            <i class="bi bi-linkedin"></i>
+
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+
+        </nav>
+        <main>
+            <section class="destaque">
+
+
+                <section class="destaque">
+
+                    <div class="conteudo-esquerda">
+
+                        <!-- HERO -->
+                        <section class="hero">
+
+                            <div class="hero-banner">
+
+                                <img src="IMG/banner-avif1.jpg" alt="banner">
+
+                                <div class="hero-conteudo">
+
+                                    <span>Filme em destaque</span>
+
+                                    <h1>
+                                        Homem-Aranha <br>
+                                        Sem volta para casa
+                                    </h1>
+
+                                    <p>
+                                        O multiverso se abre e Peter Parker precisa
+                                        encarar novos desafios
+                                    </p>
+
+                                    <div class="botoes">
+
+                                        <button class="btn-red" data-filme="homem-aranha">
+                                            Assistir agora
+                                        </button>
+
+                                        <button class="btn-claro favorito" data-filme="batman">
+                                            <i class="bi bi-plus-lg"></i>
+                                            Adicionar aos favoritos
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </section>
+
+                        <!-- CATEGORIAS -->
+
+                        <section class="categorias">
+
+                            <div class="topo-categoria">
+
+                                <h2>Categorias</h2>
+
+                                <a href="#" class="ver-todas">Ver todas →</a>
+
+                            </div>
+
+                            <div class="cards-categorias">
+
+                                <!-- cards -->
+
+                                <article class="card-categoria" data-categoria="Ação">
+                                    <img src="IMG/pipoca.png" alt="Ação">
+                                    <div class="overlay-categoria">
+                                        <h3>Ação</h3>
+                                    </div>
+                                </article>
+
+                                <article class="card-categoria" data-categoria="Aventura">
+                                    <img src="IMG/movie.webp" alt="movie">
+                                    <div class="overlay-categoria">
+                                        <h3>Aventura</h3>
+                                    </div>
+                                </article>
+
+                                <article class="card-categoria" data-categoria="Comédia">
+                                    <img src="IMG/mascara.webp" alt="">
+                                    <div class="overlay-categoria">
+                                        <h3>Comedia</h3>
+                                    </div>
+                                </article>
+
+                                <article class="card-categoria" data-categoria="Ficção Científica">
+                                    <img src="IMG/dart.webp" alt="">
+                                    <div class="overlay-categoria">
+                                        <h3>Ficção cientifica</h3>
+                                    </div>
+                                </article>
+
+                                <article class="card-categoria" data-categoria="fantasia">
+                                    <img src="IMG/dragao.webp" alt="">
+                                    <div class="overlay-categoria">
+                                        <h3>Fantasia</h3>
+                                    </div>
+                                </article>
+
+                                <article class="card-categoria" data-categoria="Drama">
+                                    <img src="IMG/coringa.webp" alt="">
+                                    <div class="overlay-categoria">
+                                        <h3>Drama</h3>
+                                    </div>
+                                </article>
+
+                                <article class="card-categoria" data-categoria="Suspense">
+                                    <img src="IMG/suspense.webp" alt="">
+                                    <div class="overlay-categoria">
+                                        <h3>Suspense</h3>
+                                    </div>
+                                </article>
+
+                                <article class="card-categoria" data-categoria="Terror">
+                                    <img src="IMG/terror.webp" alt="">
+                                    <div class="overlay-categoria">
+                                        <h3>Terror</h3>
+                                    </div>
+                                </article>
+
+
+                            </div>
+
+                        </section>
+
+                        <!-- FILMES -->
+
+                        <section class="filmes-populares">
+
+                            <div class="topo-filmes">
+
+                                <h2>Filmes populares</h2>
+
+                                <a href="#" class="ver-todas">Ver todas →</a>
+
+                            </div>
+
+                            <div class="cards-filmes">
+
+                                <article class="card-filme" data-filme="Vingadores" data-img="IMG-2/vingadores.webp"
+                                    data-descricao="Vingadores em ação" data-genero="Ação" data-nota="8.7"
+                                    data-ano="1999">
+
+                                    <button class="btn-favoritar" data-filme="vingadores">
+                                        <i class="bi bi-heart-fill"></i>
+                                    </button>
+
+                                    <img src="IMG-2/vingadores.webp" alt="">
+
+                                </article>
+
+                                <article class="card-filme" data-filme="batman" data-img="IMG-2/batman.webp"
+                                    data-descricao="Batman enfrenta novos desafios em Gotham." data-genero="Ação"
+                                    data-nota="8.2" data-ano="2022">
+
+                                    <button class="btn-favoritar" data-filme="batman">
+                                        <i class="bi bi-heart-fill"></i>
+                                    </button>
+
+                                    <img src="IMG-2/batman.webp">
+
+                                </article>
+
+                                <article class="card-filme" data-filme="top gun" data-img="IMG-2/top-gun.webp"
+                                    data-descricao="Top-gun " data-genero="Aventura" data-nota="8.7" data-ano="1999">
+
+                                    <button class="btn-favoritar" data-filme="top gun">
+                                        <i class="bi bi-heart-fill"></i>
+                                    </button>
+
+                                    <img src="IMG-2/top-gun.webp">
+
+
+                                </article>
+
+                                <article class="card-filme" data-filme="deadpool" data-img="IMG-2/deadpool.webp"
+                                    data-descricao="Deadpool embarca em uma nova aventura." data-genero="Comédia"
+                                    data-nota="8.7" data-ano="1999">
+
+                                    <button class="btn-favoritar" data-filme="deadpool">
+                                        <i class="bi bi-heart-fill"></i>
+                                    </button>
+
+                                    <img src="IMG-2/deadpool.webp">
+
+                                </article>
+
+                                <article class="card-filme" data-filme="openheimer" data-img="IMG-2/openheimer.webp"
+                                    data-descricao="Openheimer seriado" data-genero="Ficção Científica" data-nota="8.7"
+                                    data-ano="1999">
+
+                                    <button class="btn-favoritar" data-filme="openheimer">
+                                        <i class="bi bi-heart-fill"></i>
+                                    </button>
+
+                                    <img src="IMG-2/openheimer.webp">
+
+                                </article>
+
+                                <article class="card-filme" data-filme="jurassic" data-img="IMG-2/jurassic.jpg"
+                                    data-descricao="Jurrasic parke" data-genero="Aventura" data-nota="8.7"
+                                    data-ano="1999">
+
+                                    <button class="btn-favoritar" data-filme="jurassic">
+                                        <i class="bi bi-heart-fill"></i>
+                                    </button>
+
+                                    <img src="IMG-2/jurassic.jpg">
+
+                                </article>
+
+                                <article class="card-filme" data-filme="matrix" data-img="IMG-2/matrix.webp"
+                                    data-descricao="Neo descobre a verdade sobre a Matrix."
+                                    data-genero="Ficção Científica" data-nota="8.7" data-ano="1999">
+
+                                    <button class="btn-favoritar" data-filme="matrix">
+                                        <i class="bi bi-heart-fill"></i>
+                                    </button>
+
+                                    <img src="IMG-2/matrix.webp">
+
+                                </article>
+
+                                <article class="card-filme" data-filme="gardioesgalax"
+                                    data-img="IMG-2/gardioesgalax.webp" data-descricao="Gardios da galax"
+                                    data-genero="Ação">
+
+                                    <button class="btn-favoritar" data-filme="gardioesgalax">
+                                        <i class="bi bi-heart-fill"></i>
+                                    </button>
+
+                                    <img src="IMG-2/gardioesgalax.webp">
+
+                                </article>
+
+                            </div>
+                        </section>
+
+                        <!-- SERIES -->
+
+                        <section class="filmes-populares">
+
+                            <div class="topo-filmes">
+
+                                <h2>Séries Populares</h2>
+
+                                <a href="#" class="ver-todas">Ver todas →</a>
+
+                            </div>
+
+                            <div class="cards-filmes">
+
+                                <article class="card-filme" data-filme="tangerina" data-img="IMG-SERIES/tangerina.webp"
+                                    data-descricao="Seriado tangerina" data-genero="Drama" data-nota="8.7"
+                                    data-ano="1999">
+
+                                    <img src="IMG-SERIES/tangerina.webp" alt="">
+
+                                </article>
+
+                                <article class="card-filme" data-filme="loki" data-img="IMG-SERIES/loki.webp"
+                                    data-descricao="Seriado do loki" data-genero="fantasia" data-nota="8.7"
+                                    data-ano="1999">
+
+                                    <img src="IMG-SERIES/loki.webp">
+
+                                </article>
+
+                                <article class="card-filme" data-filme="game" data-img="IMG-SERIES/game.webp"
+                                    data-genero="Ficção Científica" data-nota="8.7" data-ano="1999">
+
+                                    <img src="IMG-SERIES/game.webp">
+
+                                </article>
+
+                                <article class="card-filme" data-filme="peaky" data-img="IMG-SERIES/peaky.webp"
+                                    data-descricao="Seriado peaky" data-genero="Ficção Científica" data-nota="8.7"
+                                    data-ano="1999">
+
+                                    <img src="IMG-SERIES/peaky.webp">
+
+                                </article>
+
+                                <article class="card-filme" data-filme="wandinha" data-img="IMG-SERIES/wandinha.webp"
+                                    data-descricao="Seriado da wandinha" data-genero="Terror" data-nota="8.7"
+                                    data-ano="1999">
+
+                                    <img src="IMG-SERIES/wandinha.webp">
+
+                                </article>
+
+                                <article class="card-filme" data-filme="thelast" data-img="IMG-SERIES/tehlast.webp"
+                                    data-descricao="Seriado thelast" data-genero="Ficção Científica" data-nota="8.7"
+                                    data-ano="1999">
+
+                                    <img src="IMG-SERIES/thelast.webp">
+
+                                </article>
+
+                                <article class="card-filme" data-filme="walking" data-img="IMG-SERIES/walking-dead.webp"
+                                    data-descricao="Seriado do walkink dead" data-genero="Suspense" data-nota="8.7"
+                                    data-ano="1999">
+
+                                    <img src="IMG-SERIES/walking-dead.webp">
+
+                                </article>
+
+                                <article class="card-filme" data-filme="super-natural"
+                                    data-img="IMG-SERIES/super-natural.webp" data-descricao="Seriado do super natural"
+                                    data-genero="Ficção Científica" data-nota="8.7" data-ano="1999">
+
+                                    <img src="IMG-SERIES/super-natural.webp">
+
+                                </article>
+
+                            </div>
+                        </section>
+
+                    </div>
+
+                </section>
+
+
+                <aside class="card-lateral">
+
+                    <div class="card-caixa">
+                        <div class="lado-lado">
+                            <div class="sobreBanner-mini">
+                                <img src="IMG/spider.jpg" alt="mini-Banner">
+                            </div>
+                            <div class="aoLado">
+                                <h2>Homem Aranha<br>
+                                    Sem volta para casa
+                                </h2>
+                                <ul>
+                                    <li><a href="#">Ação</a></li>
+                                    <li><a href="#">Aventura</a></li>
+                                    <li><a href="#">Fantasia</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+
+                        <p>Peter Parker tem sua indentidade revelada<br>
+                            e precisa ldiar com as consequencias disso,<br>
+                            enquanto enfrenta os novos inimigos e<br>
+                            explora o multiverso.
+                        </p>
+                        <div class="botoes-coluna">
+                            <button class="btn-red" data-filme="homem-aranha">Assistir agora</button>
+                            <button class="btn-claro favorito" data-filme="homem aranha">
+                                <i class=" bi bi-plus-lg"></i>Adicionar aos favoritos
+                            </button>
+                        </div>
+                        <h3>Compartilhar</h3>
+                        <div class="aplicativos-redes">
+                            <a href="https://wa.me/5516981786112" target="_blank">
+                                <i class="bi bi-whatsapp"></i>
+                            </a>
+
+                            <a href="https://www.facebook.com/mateushenrique.rodrigues.98">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+
+                            <a href="mailto:delimamateushenriquerodrigues@gmail.com">
+                                <i class="bi bi-envelope-fill"></i>
+                            </a>
+
+                            <a href="https://mi-techstore.netlify.app/">
+                                <i class="bi bi-code-square"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="cineFlix">
+                        <img src="IMG/pipoca.png" alt="">
+                        <div class="texto-pipoca">
+                            <img src="IMG/coroa.png" alt="" class="coroa-img">
+                            <h3>Porque escolher CineFlix?</h3>
+                            <ul>
+                                <li><i class="bi bi-check-circle-fill"></i>Catalálogo de filmes e séries</li>
+                                <li><i class="bi bi-check-circle-fill"></i>Interface moderna e intuitiva</li>
+                                <li><i class="bi bi-check-circle-fill"></i>Assista em qualquer dispositivo</li>
+                                <li><i class="bi bi-check-circle-fill"></i>Salve seus favoritos</li>
+                            </ul>
+
+                        </div>
+                    </div>
+
+                </aside>
+            </section>
+
+
+
+        </main>
+
+    </div>
+
+
+    <div class="modal">
+
+        <div class="modal-conteudo">
+
+            <span class="fechar">&times;</span>
+
+            <img src="" class="modal-img">
+
+            <h2 class="modal-titulo"></h2>
+            <div class="info-filme">
+
+                <span class="nota"></span>
+
+                <span class="genero"></span>
+
+                <span class="ano"></span>
+
+            </div>
+
+            <p class="modal-descricao"></p>
+
+            <button class="btn-red">
+                Assistir Agora
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="modal-config">
+        <div class="config-conteudo">
+            <span class="fechar-config">
+                &times;
+            </span>
+            <h2>Configuraçôes</h2>
+            <ul>
+                <li><a href="#" class="tema-claro">☀️ Tema Claro</a></li>
+                <li><a href="#" class="notificacoes">🔔 Notificações</a></li>
+                <li><a href="#" class="perfil-config">👤 Perfil</a></li>
+                <li><a href="#" class="cineFlix-config">🎬 CineFlix v1.0</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!--  Modal Perfil  -->
+
+    <div class="modal-perfil">
+
+        <div class="perfil-conteudo">
+
+            <span class="fechar-perfil">
+                &times;
+            </span>
+
+            <img src="IMG/Teus.jpeg" alt="Perfil" class="foto-perfil">
+
+            <h2>👤 Mateus Rodrigues</h2>
+
+            <p>💻 Desenvolvedor Front-End</p>
+
+            <p>🎬 Projeto: CineFlix</p>
+
+            <a href="https://github.com/Mateus642156">
+                <i class="bi bi-github"></i>
+                Ver perfil no GitHub
+            </a>
+            <p>🎬 Criador do CineFlix</p>
+
+        </div>
+
+    </div>
+
+    <!--Modal CineFlix-->
+    <div class="modal-cineFlix">
+
+        <div class="cineFlix-conteudo">
+
+            <span class="fechar-cineFlix">
+                &times;
+            </span>
+
+            <img src="IMG/modalCineFlix.png" alt="logo" class="logo-cineFlix">
+            <h2>Projeto desenvolvido para estudos de Front-End.</h2>
+            <div class="info-grid">
+                <div class="card-info">
+                    <h3>Tecnologias</h3>
+                    <ul>
+                        <li>📚 Tecnologias utilizadas: HTML, CSS, JavaScript</li>
+                        <li>🎨 Design moderno e responsivo</li>
+                        <li>💾 LocalStorage</li>
+                        <li>🌐 Site responsivo e interativo</li>
+                        <li>🔗 GitHub:<a href="https://github.com/Mateus642156" target="_blank">Mateus642156</a></li>
+                    </ul>
+                </div>
+                <div class="card-info">
+                    <h3>Funcionalidades</h3>
+                    <ul>
+                        <li>🎬 Catálogo de filmes e séries</li>
+                        <li>🔍 Busca por filmes, séries e atores</li>
+                        <li>⭐ Adicionar aos favoritos</li>
+                        <li>⏰ Adicionar para assistir depois</li>
+                        <li>💡 Notificações de novos lançamentos</li>
+                        <li>⚙️ Configurações de tema e perfil</li>
+                        <li>📱 Responsivo para dispositivos móveis</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="info-grids">
+                <div class="card-infos">
+                    <h3>🎯 Objetivo do Projeto</h3>
+                    <p class="objetivo-projeto">
+
+                        O CineFlix foi desenvolvido para consolidar e aprimorar meus conhecimentos em HTML, CSS e
+                        JavaScript
+                        através da criação de uma aplicação moderna inspirada em plataformas de streaming.
+
+                        O projeto tem como objetivo praticar conceitos de responsividade, manipulação do DOM,
+                        LocalStorage e
+                        criação de interfaces interativas, representando minha evolução no desenvolvimento Front-End e
+                        minha
+                        preparação para oportunidades profissionais na área de tecnologia.
+                    </p>
+                </div>
+                <div class="card-infos">
+                    <h3>🚀 Próximos Passos</h3>
+                    <ul>
+                        <li>🔗 Integração com API de filmes</li>
+                        <li>🎥 Sistema de reprodução</li>
+                        <li>👥 Autenticação de usuários</li>
+                        <li>⭐ Avaliação de filmes e séries</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+
+    </div>
+
+    <!--modal sair -->
+    <div class="modal-sair">
+
+        <div class="sair-conteudo">
+
+            <h2>👋 Até logo!</h2>
+
+            <p>
+                Obrigado por visitar
+                o CineFlix.
+            </p>
+
+            <button class="fechar-sair">
+
+                Fechar
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+
+</body>
+
+</html>
